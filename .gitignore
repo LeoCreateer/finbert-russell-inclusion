@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# FTSE Russell PDFs are licensed LSEG data: downloaded at runtime, not redistributed
+data/raw/
+data/news_cache/
+data/prices/
+data/sec_company_tickers.json
